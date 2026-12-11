@@ -75,7 +75,7 @@ body {
 
 h2 {
   margin-top: 0;
-  border-bottom: 2px solid #e668af;
+  border-bottom: 2px solid #ef84af;
   display: inline-block;
   padding-bottom: 0.3rem;
 }
@@ -92,7 +92,7 @@ h2 {
   height: 140px;
   border-radius: 50%;
   object-fit: cover;
-  border: 3px solid #2563eb;
+  border: 3px solid #ef84af;
 }
 
 .subtitle {
@@ -108,7 +108,7 @@ h2 {
 }
 
 .contact-links a {
-  color: #2563eb;
+  color: #ef84af;
   text-decoration: none;
   font-weight: 500;
 }
@@ -133,13 +133,13 @@ h2 {
 }
 
 .progress {
-  background: #2563eb;
+  background: #ef84af;
   height: 100%;
 }
 
 /* 時間軸 */
 .timeline {
-  border-left: 3px solid #2563eb;
+  border-left: 3px solid #ef84af;
   padding-left: 1.5rem;
   margin-left: 0.5rem;
 }
@@ -156,13 +156,13 @@ h2 {
   top: 0.35rem;
   width: 12px;
   height: 12px;
-  background: #2563eb;
+  background: #ef84af;
   border-radius: 50%;
 }
 
 .timeline-item .time {
   font-size: 0.85rem;
-  color: #2563eb;
+  color: #ef84af;
   font-weight: bold;
 }
 
@@ -199,7 +199,7 @@ h2 {
   display: inline-block;
   margin-top: 0.5rem;
   padding: 0.4rem 0.9rem;
-  background: #2563eb;
+  background: #ef84af;
   color: #fff;
   text-decoration: none;
   border-radius: 6px;
@@ -208,7 +208,7 @@ h2 {
 }
 
 .btn:hover {
-  background: #1d4ed8;
+  background: #ef84af;
 }
 
 footer {
