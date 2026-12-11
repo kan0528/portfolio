@@ -35,7 +35,7 @@ body {
 .logo {
   font-weight: bold;
   font-size: 1.2rem;
-  color: #2563eb;
+  color: #c099bd;
   text-decoration: none;
 }
 
@@ -55,7 +55,7 @@ body {
 }
 
 .nav-links a:hover {
-  color: #2563eb;
+  color: #ef84af;
 }
 
 /* 主容器與區塊 */
@@ -75,7 +75,7 @@ body {
 
 h2 {
   margin-top: 0;
-  border-bottom: 2px solid #2563eb;
+  border-bottom: 2px solid #e668af;
   display: inline-block;
   padding-bottom: 0.3rem;
 }
